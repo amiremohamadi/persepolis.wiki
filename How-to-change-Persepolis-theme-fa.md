@@ -1,0 +1,54 @@
+<div dir="rtl"> 
+
+
+در دانلود منجر پرسپولیس شما میتوانید تم و آیکن و فونت و ... دلخواه خود را انتخاب کنید
+
+۱- از منوی edit گزینه preferences را نتخاب کنید.
+
+۲- گزینه های style و Color Scheme را برای تغییر تم و گزینه icons را برای تغییر آیکن ها تغییر دهید
+
+استایل Fusion به همراه رنگ بندی Dark Fusion برای سیستم عامل ویندوز توصیه می‌شود.
+۳- بعد از انتخاب تنظیمات مورد علاقه پرسپولیس را یک بار ری استارت کنید.
+
+
+اگر از میزکار هایی که با GTK+ نوشته شده اند(مثل گنوم ، سینامون، ایکس اف سی ای، ماتای، باجی و ...) استفاده میکنید، بهتر است این بسته را هم نصب کنید تا پرسپولیس ظاهر هماهنگ تری با میزکار شما داشته باشد:
+
+
+<div dir="ltr">
+
+Arch:
+
+      yaourt -S adwaita-qt5
+
+Debian,Ubuntu, Mint ,... :
+ 
+      sudo apt-get install adwaita-qt
+
+Fedora:
+
+      sudo dnf install adwaita-qt
+
+
+<div dir="rtl">
+بعد از نصب این بسته میتوانید استایل adwaita رو انتخاب کنید.
+
+در تصاویر زیر نمیونه های style های مختلف در سیستم عامل های مختلف را میبینید.
+
+<div dir="ltr"> 
+
+#### operating system: ArchLinux + KDE >> Style: Breeze , Color Scheme: System 
+![ScreenShot](https://persepolisdm.github.io/img/screen/persepolis.png)
+
+
+
+#### operating system: Mac OSX , Style: Macintosh , Color Scheme: System
+![ScreenShot](https://persepolisdm.github.io/img/screen/mac.png)
+
+
+
+#### operating system: MicroSoft Windows , Style: Fusion , Color Scheme: Dark Fusion
+![ScreenShot](https://persepolisdm.github.io/img/screen/windows.png)
+
+
+
+
